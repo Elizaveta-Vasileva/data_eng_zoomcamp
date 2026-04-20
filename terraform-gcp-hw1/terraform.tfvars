@@ -1,0 +1,5 @@
+project         = "de-zoomcamp-hw1-493913"
+region          = "europe-west1"
+location        = "EU"
+bq_dataset_name = "ny_taxi_dataset"
+gcs_bucket_name = "elizaveta-ny-taxi-bucket-493913"
